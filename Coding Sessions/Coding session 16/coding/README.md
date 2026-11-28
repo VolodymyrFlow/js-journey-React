@@ -1,16 +1,40 @@
-# React + Vite
+# Workout List Prototype
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An incomplete React prototype for entering workouts and rendering a list through separate form and list components. It is retained as a small component-state example, not a finished application.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, JavaScript, JSX, and Vite 8.
 
-## React Compiler
+## Implemented Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- App-level array state passed to child components.
+- A controlled text input with empty-input validation.
+- Logic for appending workout text and mapping list entries.
 
-## Expanding the ESLint configuration
+## Local Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use Node.js 22.12+ and npm. From this directory:
+
+```bash
+npm install
+npm run dev
+```
+
+The development server does not make the prototype functional: the source issues below must be resolved for the interface to work.
+
+## Current Limitations
+
+- App imports `WorkoutList.jsx`, but the tracked file is named `Workout.List.jsx`.
+- The list file exports `WorkoutsList`, which is not the declared component name.
+- The Add button uses `on Click` rather than `onClick`, so the intended click handler is not attached.
+- There is no persistence or backend.
+
+## Available Checks
+
+```bash
+npm run lint
+npm run build
+```
+
+These commands are provided by package.json; the source issues above mean they should not be assumed to pass.

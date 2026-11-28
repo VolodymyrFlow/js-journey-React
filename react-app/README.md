@@ -1,16 +1,35 @@
-# React + Vite
+# React Product Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal product-menu and cart interface built with React. Users can add predefined products and see their names appear in the cart.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, JavaScript, JSX, and Vite 8.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Display Pizza, Burger, and Pasta with fixed prices.
+- Add products to the cart using button click handlers.
+- Render cart entries from React state.
 
-## Expanding the ESLint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use Node.js 22.12+ and npm. From this directory:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the address printed by Vite.
+
+## Checks
+
+```bash
+npm run lint
+npm run build
+```
+
+## Notes
+
+Cart entries are kept in memory only. This example has no removal action, total calculation, persistence, or checkout.
